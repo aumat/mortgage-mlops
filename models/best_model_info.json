@@ -1,0 +1,15 @@
+{
+  "model_name": "lightgbm",
+  "run_id": "551b874ca9ac44c69410369aa83ec50c",
+  "primary_metric": "f1",
+  "metrics": {
+    "accuracy": 0.91,
+    "precision": 0.9167,
+    "recall": 0.9662,
+    "f1": 0.9408,
+    "roc_auc": 0.9507
+  },
+  "experiment": "mortgage-approval",
+  "n_trials": 50,
+  "cv_folds": 5
+}

@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/umaak/mortgage-mlops/mlruns/1/models/m-77d931c4ee294610b2ca85297589003b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-77d931c4ee294610b2ca85297589003b
+model_size_bytes: 79372
+model_uuid: m-77d931c4ee294610b2ca85297589003b
+prompts: null
+run_id: 551b874ca9ac44c69410369aa83ec50c
+utc_time_created: '2026-03-10 17:28:35.275873'
